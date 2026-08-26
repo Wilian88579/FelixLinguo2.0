@@ -1,0 +1,10 @@
+{
+  "name": "FelixLinguo - Aprenda Inglês",
+  "description": "Uma plataforma gamificada de ensino de inglês inspirada no Duolingo, com sistema de conquistas, níveis personalizados e conteúdo gerado por IA para uma experiência sem limites.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
